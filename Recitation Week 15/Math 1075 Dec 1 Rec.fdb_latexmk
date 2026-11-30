@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1796055369.95086 "/Users/samkim/Documents/GitHub/Math-1075/Recitation Week 15/Math 1075 Dec 1 Rec.tex" "Math 1075 Dec 1 Rec.pdf" "Math 1075 Dec 1 Rec" 1796055370.78303 0
-  "/Users/samkim/Documents/GitHub/Math-1075/Recitation Week 15/Math 1075 Dec 1 Rec.tex" 1796055369.68133 1607 eeab19a92daf7d0a121405e667f6e529 ""
+["pdflatex"] 1796069584.08684 "/Users/samkim/Documents/GitHub/Math-1075/Recitation Week 15/Math 1075 Dec 1 Rec.tex" "Math 1075 Dec 1 Rec.pdf" "Math 1075 Dec 1 Rec" 1796069584.91429 0
+  "/Users/samkim/Documents/GitHub/Math-1075/Recitation Week 15/Math 1075 Dec 1 Rec.tex" 1796069573.44983 1606 e53b7f3b58970845c31bad750544578c ""
   "/usr/local/texlive/2024/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2024/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
   "/usr/local/texlive/2024/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1246382020 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
@@ -88,9 +88,9 @@
   "/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1732199361.25952 5467645 128b85b7cde5f5edc5cb7f1dd7ff8736 ""
   "/usr/local/texlive/2024/texmf-var/web2c/pdftex/pdflatex.fmt" 1732199214 8221433 06b60431523ad3b6d3a2e7a505f5b4db ""
   "/usr/local/texlive/2024/texmf.cnf" 1710266656 577 e590dabc9e28c5b61546e15f63eebcdf ""
-  "Math 1075 Dec 1 Rec.aux" 1796055370.73448 444 eb0a6a6d23dccb6802b9564b2e1cae4d "pdflatex"
-  "Math 1075 Dec 1 Rec.out" 1796055370.73499 556 17a54c50d50eb57f461fb7de5027f288 "pdflatex"
-  "Math 1075 Dec 1 Rec.tex" 1796055369.68133 1607 eeab19a92daf7d0a121405e667f6e529 ""
+  "Math 1075 Dec 1 Rec.aux" 1796069584.86261 444 eb0a6a6d23dccb6802b9564b2e1cae4d "pdflatex"
+  "Math 1075 Dec 1 Rec.out" 1796069584.86326 556 17a54c50d50eb57f461fb7de5027f288 "pdflatex"
+  "Math 1075 Dec 1 Rec.tex" 1796069573.44983 1606 e53b7f3b58970845c31bad750544578c ""
   "Screenshot 2026-11-30 at 11.06.09 AM.png" 1796054773.48601 53033 e5b2d529dbebe8854f979cc4deb03348 ""
   "Screenshot 2026-11-30 at 11.12.15 AM.png" 1796055138.82546 183559 2cb8482a85065b6d99b3212750bba05e ""
   (generated)

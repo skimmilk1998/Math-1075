@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.11.21)  30 NOV 2026 10:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.11.21)  30 NOV 2026 11:16
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -371,30 +371,17 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 48
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
 Package hyperref Info: Link coloring OFF on input line 15.
+ (./Math 1075 Dec 1 Rec.out) (./Math 1075 Dec 1 Rec.out)
 \@outlinefile=\write3
 \openout3 = `"Math 1075 Dec 1 Rec.out"'.
 
-
-
-LaTeX Warning: File `Screenshot 2026-11-23 at 10.34.17 AM.png' not found on input line 27.
-
-
-/Users/samkim/Documents/GitHub/Math-1075/Recitation Week 15/Math 1075 Dec 1 Rec.tex:27: Package pdftex.def Error: File `Screenshot 2026-11-23 at 10.34.17 AM.png' not found: using draft setting.
-
-See the pdftex.def package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.27 ...creenshot 2026-11-23 at 10.34.17 AM.png}
-                                                  
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-Missing character: There is no � in font cmtt12!
-Missing character: There is no � in font cmtt12!
-Missing character: There is no � in font cmtt12!
+<Screenshot 2026-11-30 at 11.06.09 AM.png, id=12, 786.94pt x 172.645pt>
+File: Screenshot 2026-11-30 at 11.06.09 AM.png Graphic file (type png)
+<use Screenshot 2026-11-30 at 11.06.09 AM.png>
+Package pdftex.def Info: Screenshot 2026-11-30 at 11.06.09 AM.png  used on input line 27.
+(pdftex.def)             Requested size: 469.75502pt x 103.05827pt.
 LaTeX Font Info:    Trying to load font information for U+msa on input line 34.
-(/usr/local/texlive/2024/texmf-dist/tex/latex/amsfonts/umsa.fd
+ (/usr/local/texlive/2024/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
 LaTeX Font Info:    Trying to load font information for U+msb on input line 34.
@@ -402,57 +389,33 @@ LaTeX Font Info:    Trying to load font information for U+msb on input line 34.
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ) [1
 
-{/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] [2]
-Overfull \hbox (6.82268pt too wide) in paragraph at lines 58--58
-[]\OT1/cmr/bx/n/17.28 Solving Quadratic Equa-tions - Com-plet-ing the Square 
- []
-
-
-LaTeX Warning: File `Screenshot 2026-11-23 at 11.03.02 AM.png' not found on input line 62.
-
-
-/Users/samkim/Documents/GitHub/Math-1075/Recitation Week 15/Math 1075 Dec 1 Rec.tex:62: Package pdftex.def Error: File `Screenshot 2026-11-23 at 11.03.02 AM.png' not found: using draft setting.
-
-See the pdftex.def package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.62 ...creenshot 2026-11-23 at 11.03.02 AM.png}
-                                                  
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-Missing character: There is no � in font cmtt12!
-Missing character: There is no � in font cmtt12!
-Missing character: There is no � in font cmtt12!
-[3] [4] [5] (./Math 1075 Dec 1 Rec.aux)
+{/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map} <./Screenshot 2026-11-30 at 11.06.09 AM.png>] [2]
+<Screenshot 2026-11-30 at 11.12.15 AM.png, id=30, 1028.84375pt x 324.21124pt>
+File: Screenshot 2026-11-30 at 11.12.15 AM.png Graphic file (type png)
+<use Screenshot 2026-11-30 at 11.12.15 AM.png>
+Package pdftex.def Info: Screenshot 2026-11-30 at 11.12.15 AM.png  used on input line 62.
+(pdftex.def)             Requested size: 469.75502pt x 148.03084pt.
+ [3 <./Screenshot 2026-11-30 at 11.12.15 AM.png>] [4] (./Math 1075 Dec 1 Rec.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-02-20>
  ***********
-
-
-Package rerunfilecheck Warning: File `"Math 1075 Dec 1 Rec".out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `"Math 1075 Dec 1 Rec".out':
-(rerunfilecheck)             Before: <no file>
-(rerunfilecheck)             After:  F2215D687800D1DB19C44473FB5DE3BA;627.
+Package rerunfilecheck Info: File `"Math 1075 Dec 1 Rec".out' has not changed.
+(rerunfilecheck)             Checksum: 17A54C50D50EB57F461FB7DE5027F288;556.
  ) 
 Here is how much of TeX's memory you used:
- 11500 strings out of 474116
- 179085 string characters out of 5743681
- 1928187 words of memory out of 5000000
- 33722 multiletter control sequences out of 15000+600000
- 564086 words of font info for 59 fonts, out of 8000000 for 9000
+ 11458 strings out of 474116
+ 176761 string characters out of 5743681
+ 1929187 words of memory out of 5000000
+ 33678 multiletter control sequences out of 15000+600000
+ 563917 words of font info for 58 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,5n,79p,328b,440s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb>
-Output written on "Math 1075 Dec 1 Rec.pdf" (5 pages, 76140 bytes).
+ 75i,6n,79p,409b,440s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
+Output written on "Math 1075 Dec 1 Rec.pdf" (4 pages, 194847 bytes).
 PDF statistics:
- 68 PDF objects out of 1000 (max. 8388607)
- 46 compressed objects within 1 object stream
- 8 named destinations out of 1000 (max. 500000)
- 1 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 71 PDF objects out of 1000 (max. 8388607)
+ 48 compressed objects within 1 object stream
+ 7 named destinations out of 1000 (max. 500000)
+ 27 words of extra memory for PDF output out of 10000 (max. 10000000)
 

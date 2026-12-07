@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1796666283.89159 "/Users/samkim/Documents/GitHub/Math-1075/Recitation Week 16/Math 1075 Dec 8 Rec.tex" "Math 1075 Dec 8 Rec.pdf" "Math 1075 Dec 8 Rec" 1796666284.61264 0
-  "/Users/samkim/Documents/GitHub/Math-1075/Recitation Week 16/Math 1075 Dec 8 Rec.tex" 1796666283.68581 3401 455cc3b9ae62511fe19879f0377c3c1b ""
+["pdflatex"] 1796666501.54459 "/Users/samkim/Documents/GitHub/Math-1075/Recitation Week 16/Math 1075 Dec 8 Rec.tex" "Math 1075 Dec 8 Rec.pdf" "Math 1075 Dec 8 Rec" 1796666502.23779 0
+  "/Users/samkim/Documents/GitHub/Math-1075/Recitation Week 16/Math 1075 Dec 8 Rec.tex" 1796666501.33798 3448 a9b7f7e2b14aff4a5c10bba5a9e6b52d ""
   "/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/local/texlive/2024/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/tcrm1200.tfm" 1136768653 1536 74b7293ec3713bb7fdca8dd1bd1f469c ""
@@ -94,9 +94,9 @@
   "/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1732199361.25952 5467645 128b85b7cde5f5edc5cb7f1dd7ff8736 ""
   "/usr/local/texlive/2024/texmf-var/web2c/pdftex/pdflatex.fmt" 1732199214 8221433 06b60431523ad3b6d3a2e7a505f5b4db ""
   "/usr/local/texlive/2024/texmf.cnf" 1710266656 577 e590dabc9e28c5b61546e15f63eebcdf ""
-  "Math 1075 Dec 8 Rec.aux" 1796666284.55187 1113 34c5c83ff6698da79c2bc7a4c115b3e8 "pdflatex"
-  "Math 1075 Dec 8 Rec.out" 1796666284.55235 1549 24bd1a274e4ecaacbff2e7a088ed6712 "pdflatex"
-  "Math 1075 Dec 8 Rec.tex" 1796666283.68581 3401 455cc3b9ae62511fe19879f0377c3c1b ""
+  "Math 1075 Dec 8 Rec.aux" 1796666502.1744 1113 34c5c83ff6698da79c2bc7a4c115b3e8 "pdflatex"
+  "Math 1075 Dec 8 Rec.out" 1796666502.17483 1549 24bd1a274e4ecaacbff2e7a088ed6712 "pdflatex"
+  "Math 1075 Dec 8 Rec.tex" 1796666501.33798 3448 a9b7f7e2b14aff4a5c10bba5a9e6b52d ""
   (generated)
   "Math 1075 Dec 8 Rec.aux"
   "Math 1075 Dec 8 Rec.log"
